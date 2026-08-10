@@ -367,22 +367,6 @@ p {
   font-weight: 500;
 }
 
-/* ---------- GitHub Graph ---------- */
-.github-graph {
-  margin-top: 1.5rem;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: 10px;
-  padding: 1.5rem;
-  overflow-x: auto;
-}
-
-.github-graph img {
-  width: 100%;
-  max-width: 800px;
-  display: block;
-}
-
 /* ---------- Highlights ---------- */
 .highlights {
   display: flex;
